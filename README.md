@@ -1,0 +1,1 @@
+# Privacy-Policy-for-All-Mobile-Repairing-Tools-Internal-Test-Application-
